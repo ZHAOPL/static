@@ -8,10 +8,10 @@
   },
   "time": {
     "created": "2026-12-09T04:03:13Z",
-    "modified": "2026-12-09T06:55:14Z",
+    "modified": "2026-12-09T07:04:27Z",
     "1.1.5": "2026-12-09T04:03:13Z",
     "1.1.6": "2026-12-09T06:17:13Z",
-    "1.2.0": "2026-12-09T06:55:14Z"
+    "1.2.0": "2026-12-09T07:04:27Z"
   },
   "versions": {
     "1.1.5": {
@@ -69,7 +69,6 @@
       "description": "Creek SDK bridge for HarmonyOS",
       "author": "",
       "license": "Apache-2.0",
-      "main": "Index.ets",
       "types": "Index.d.ets",
       "keywords": [
         "harmonyos",
@@ -81,7 +80,7 @@
       "dependencies": {},
       "dynamicDependencies": {},
       "dist": {
-        "integrity": "sha512-YgJ4sfW6frjjU7zsdN2mMORoFqDd7Axhe4IwfT3gEiNCsDH3zS6Qo9rzk5rTJ+FK64xl9KN2dtOkdtJIzaYPWg==",
+        "integrity": "sha512-zTIWJoiyzNjycuKL+DoPmXspTybvikt9f7P6FhRtFaA8IS3uy2IP1h8cme9SMoxV9fuSjsVvApVAeYk9mnrTMA==",
         "tarball": "https://zhaopl.github.io/static/ohpm/repo/mylibrary/1.2.0/mylibrary-1.2.0.har"
       }
     }
