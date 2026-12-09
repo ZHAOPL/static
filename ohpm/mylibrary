@@ -8,9 +8,9 @@
   },
   "time": {
     "created": "2026-12-09T04:03:13Z",
-    "modified": "2026-12-09T05:56:58Z",
+    "modified": "2026-12-09T06:17:13Z",
     "1.1.5": "2026-12-09T04:03:13Z",
-    "1.1.6": "2026-12-09T05:56:58Z"
+    "1.1.6": "2026-12-09T06:17:13Z"
   },
   "versions": {
     "1.1.5": {
@@ -56,7 +56,7 @@
       "dependencies": {},
       "dynamicDependencies": {},
       "dist": {
-        "integrity": "sha512-jbIFN/QhYJKrzF6nzJu0pRg760VEOFhElUUweGxsnyU6Z6BPFuLe1kvn2jHBBbLPl5lFsH9202bWwdL2q1ylpA==",
+        "integrity": "sha512-reyFlFmimHCkwqjCE5egF5pDT4D14f1dN5iaIPF6lPQ+7V4lVanBKQDEkCo8YOMoRkdcgwufEnac5h2Xy2ZqOA==",
         "tarball": "https://zhaopl.github.io/static/ohpm/repo/mylibrary/1.1.6/mylibrary-1.1.6.har"
       }
     }
